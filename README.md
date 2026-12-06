@@ -35,13 +35,15 @@
 
 ## 👨‍💻 About Me
 
-Detail-oriented, dependable, and results-driven **Data Management Specialist, Excel Automation Expert, and PHP Custom Website Developer** with **10+ years of practical experience** in high-accuracy data entry, Excel automation, database management, and custom web development.
+I am a detail-oriented, dependable, and results-driven **Data Management Specialist, Excel Automation & Reporting Expert, and Custom PHP Website Developer** with **10+ years of practical experience** turning complex raw data into clean insights and building practical, database-driven web applications.
 
-- 🎓 **Academic Background:** Bachelor of Science in Computer Science (**BS-CS**) - *University of Education, Lahore (2019–2023)*
-- ⚡ **Workflow Impact:** Built automated Excel templates, macros, and structured workflows that reduced data processing time by **up to 30%**.
-- 📊 **Data & Research Scale:** Managed institutional databases, migrated legacy records, and collected/analyzed **500+ survey responses** with high accuracy.
-- 🌐 **Web & Software Craft:** Build responsive custom PHP/MySQL websites, dynamic CRUD portals, interactive forms, online utilities, and digital tools.
-- 🌍 **Languages:** **English** (Fluent) • **Urdu** (Native) • **Punjabi** (Native)
+Whether working with institutional records, building automated spreadsheet systems, or developing custom websites from scratch, I focus on **high accuracy, speed, clarity, and reliable delivery**—for remote teams, businesses, and independent clients alike.
+
+- 🎓 **Education & Training:** Bachelor of Science in Computer Science (**BS-CS**) from the *University of Education, Lahore (2019–2023)*, complemented by practical training in *Computer Applications, Office Automation, and PHP Web Development* (PBTE / Deputy Director Colleges, Vehari) plus *DigiSkills* certifications in **SEO** and **Virtual Assistance**.
+- ⚡ **Measurable Workflow Impact:** Designed automated Excel templates, **Pivot Tables, Macros, and dynamic reporting sheets** that reduced data processing time by **up to 30%** while minimizing manual errors.
+- 🗄️ **Data Operations, Migration & Research:** Managed large-scale academic and administrative records across **7+ years at Govt. Graduate College (Women), Vehari** and **1 year with Deputy Director Colleges, District Vehari**, led legacy data migrations, cleaned multi-format files (Excel, CSV, PDF, OCR), and collected/analyzed **500+ survey responses**.
+- 🌐 **Custom Web & Digital Solutions:** Developed responsive custom **PHP, MySQL, HTML5, CSS3, and JavaScript** websites, interactive forms, CRUD record portals, online utilities, and platforms such as **Adveie**, **Online Free Tools**, **OpenLearning LMS**, **Pakistan Mart**, **Natural Juice Vehari**, and **Sarmad Cabs Drive**.
+- 🤝 **Work Ethic & Collaboration:** Comfortable working independently with minimal supervision across remote, freelance, or on-site roles—strong communicator, organized under tight deadlines, and fluent in **English** (Fluent), **Urdu** (Native), and **Punjabi** (Native).
 
 ---
 
