@@ -168,35 +168,41 @@ Explore live demos, web applications, and repositories across **[mddilawar.githu
 
 ---
 
-## 📈 GitHub Activity, Live Graphs & Animations
+## 📈 GitHub Activity & Profile Showcase
 
 <div align="center">
 
-  <!-- Animated Typing / Status Banner -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=720&lines=Data+Entry+%26+Excel+Automation+Specialist;Custom+PHP+%26+MySQL+Web+Developer;10%2B+Years+Experience+%7C+30%25+Faster+Workflows" alt="Animated Typing Banner" />
+  <!-- Animated Typing Banner -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=38BDF8&center=true&vCenter=true&random=false&width=720&lines=Remote+Data+Entry+%26+Excel+Automation+Expert;Custom+PHP+%26+MySQL+Website+Developer;10%2B+Years+Experience+%7C+Up+to+30%25+Faster+Workflows" alt="Muhammad Dilawar Animated Banner" />
 
   <br/><br/>
 
-  <!-- Animated Stats & Top Languages -->
-  <img src="https://github-readme-stats.vercel.app/api?username=mddilawar&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F472B6&text_color=E2E8F0&cache_seconds=1800" alt="Muhammad Dilawar Animated GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mddilawar&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&cache_seconds=1800" alt="Top Languages Graph" />
+  <!-- GitHub Contribution Chart (Simple & Fast) -->
+  <a href="https://github.com/mddilawar">
+    <img src="https://ghchart.rshah.org/38BDF8/mddilawar" alt="mddilawar GitHub Contribution Chart" width="100%" />
+  </a>
 
   <br/><br/>
 
-  <!-- Live Contribution Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mddilawar&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=A855F7&point=F472B6&area=true&area_color=38BDF8" alt="Live GitHub Activity Graph" width="100%" />
+  <!-- GitHub Profile Trophies -->
+  <img src="https://github-profile-trophy.vercel.app/?username=mddilawar&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10" alt="mddilawar GitHub Trophies" width="100%" />
 
   <br/><br/>
 
-  <!-- Animated Contribution Snake (Requires GitHub Action Workflow below) -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mddilawar/mddilawar/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mddilawar/mddilawar/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated GitHub Contribution Snake" src="https://raw.githubusercontent.com/mddilawar/mddilawar/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
+  <!-- Direct Quick Links & Profile Highlights -->
+  <p>
+    <a href="https://github.com/mddilawar?tab=repositories">
+      <img src="https://img.shields.io/badge/📦_View_All_Repositories-1F4E78?style=for-the-badge" alt="View All Repositories" />
+    </a>
+    <a href="https://github.com/mddilawar?tab=stars">
+      <img src="https://img.shields.io/badge/⭐_Starred_Projects-B45309?style=for-the-badge" alt="Starred Projects" />
+    </a>
+    <a href="https://mddilawar.github.io/">
+      <img src="https://img.shields.io/badge/🌐_Live_Portfolio-0F766E?style=for-the-badge" alt="Live Portfolio" />
+    </a>
+  </p>
 
 </div>
----
 
 ## 🌱 Interests & Continuous Learning
 
