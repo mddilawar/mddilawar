@@ -39,13 +39,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Turning+messy+data+into+clean%2C+automated+reports+%F0%9F%93%8A;Building+custom+PHP+%26+MySQL+websites+from+scratch+%F0%9F%8C%90;10%2B+Years+of+making+workflows+faster+%26+easier+%E2%9A%A1" alt="Typing Animation" />
 </div>
 
-Hey there! 👋 I'm **Muhammad Dilawar** — a Data Management Specialist, Excel Automation enthusiast, and Custom PHP Developer with **10+ years of hands-on experience**. I enjoy taking repetitive, time-consuming data tasks and turning them into smooth, automated systems, while building practical websites that simply work.
+Hey there! 👋 I'm **Muhammad Dilawar** - a Data Management Specialist, Excel Automation enthusiast, and Custom PHP Developer with **10+ years of hands-on experience**. I enjoy taking repetitive, time-consuming data tasks and turning them into smooth, automated systems, while building practical websites that simply work.
 
 - 🎓 **The Foundation:** BS in Computer Science (**BS-CS**) from the *University of Education, Lahore*, backed by technical training (PBTE) and *DigiSkills* certifications in SEO & Virtual Assistance.
 - ⚡ **Real Impact:** Built custom Excel macros, Pivot Tables, and smart templates that cut data processing time by **up to 30%**.
 - 🗄️ **Data & Research:** Spent **8+ years** managing institutional records (*Govt. Graduate College* & *Deputy Director Colleges, Vehari*), migrating legacy systems, and analyzing **500+ survey responses**.
-- 🌐 **Web Craft:** I build responsive **PHP, MySQL, HTML5, CSS3 & JS** web apps — from custom CRUD portals to platforms like *Adveie*, *OpenLearning LMS*, and *Online Free Tools*.
-- 🤝 **Let's Connect:** Fluent in **English**, and native in **Urdu** & **Punjabi** — always open to remote, freelance, or team collaborations!
+- 🌐 **Web Craft:** I build responsive **PHP, MySQL, HTML5, CSS3 & JS** web apps - from custom CRUD portals to platforms like *Adveie*, *OpenLearning LMS*, and *Online Free Tools*.
+- 🤝 **Let's Connect:** Fluent in **English**, and native in **Urdu** & **Punjabi** - always open to remote, freelance, or team collaborations!
 
 <div align="center">
   <img src="https://img.shields.io/badge/Status-Open_for_Work-2ea44f?style=for-the-badge&logo=github" alt="Open for Work" />
@@ -217,22 +217,22 @@ Explore live demos, web applications, and repositories across **[mddilawar.githu
   <tbody>
     <tr bgcolor="#F8FAFC">
       <td><strong>📊 Excel & Automation</strong></td>
-      <td><code>█████████░ 96%</code> — Macros, Pivot Tables & live dashboards</td>
+      <td><code>█████████░ 96%</code> - Macros, Pivot Tables & live dashboards</td>
       <td align="center"><img src="https://img.shields.io/badge/30%25_Faster-16A34A?style=flat-square" alt="30% Faster" /></td>
     </tr>
     <tr bgcolor="#FFFFFF">
       <td><strong>🗄️ Data & Records</strong></td>
-      <td><code>██████████ 98%</code> — High-accuracy entry, cleaning & migration</td>
+      <td><code>██████████ 98%</code> - High-accuracy entry, cleaning & migration</td>
       <td align="center"><img src="https://img.shields.io/badge/500%2B_Surveys-0284C7?style=flat-square" alt="500+ Surveys" /></td>
     </tr>
     <tr bgcolor="#F8FAFC">
       <td><strong>🌐 PHP & MySQL Web</strong></td>
-      <td><code>█████████░ 88%</code> — Custom CRUD portals, forms & web apps</td>
+      <td><code>█████████░ 88%</code> - Custom CRUD portals, forms & web apps</td>
       <td align="center"><img src="https://img.shields.io/badge/Full_Stack-7C3AED?style=flat-square" alt="Full Stack" /></td>
     </tr>
     <tr bgcolor="#FFFFFF">
       <td><strong>📝 Office & Reporting</strong></td>
-      <td><code>█████████░ 95%</code> — Clean docs, sheets & executive decks</td>
+      <td><code>█████████░ 95%</code> - Clean docs, sheets & executive decks</td>
       <td align="center"><img src="https://img.shields.io/badge/10%2B_Years-EA580C?style=flat-square" alt="10+ Years" /></td>
     </tr>
   </tbody>
