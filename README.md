@@ -87,7 +87,7 @@ Explore live demos, web applications, and repositories across **[mddilawar.githu
       <td><strong>Adveie</strong></td>
       <td><img src="https://img.shields.io/badge/Custom_PHP-777BB4?style=flat-square" alt="Custom PHP" /></td>
       <td>Custom PHP web platform, dynamic pages, and structured modules</td>
-      <td><a href="https://mddilawar.github.io/">🌐 Portfolio Demo</a></td>
+      <td><a href="https://adveie.com/">🌐 Advances in Educational Inclusion and Equity</a></td>
     </tr>
     <tr bgcolor="#FFFFFF">
       <td><strong>Online Free Tools</strong></td>
