@@ -37,7 +37,7 @@
 
 I am a detail-oriented, dependable, and results-driven **Data Management Specialist, Excel Automation Expert, and PHP Custom Website Developer** with **10+ years of practical experience** handling high-volume records, administrative workflows, data cleaning, and database-backed web applications.
 
-- 🎓 **Academic Background:** Bachelor of Science in Computer Science (**BS-CS**) — *University of Education, Lahore (2019–2023)*
+- 🎓 **Academic Background:** Bachelor of Science in Computer Science (**BS-CS**) *University of Education, Lahore (2019–2023)*
 - ⚡ **Workflow Impact:** Built automated Excel templates, macros, and structured workflows that reduced data processing time by **up to 30%**.
 - 📊 **Data & Research Scale:** Managed institutional databases, migrated legacy records, and collected/analyzed **500+ survey responses** with high accuracy.
 - 🌐 **Web & Software Craft:** Build responsive custom PHP/MySQL websites, dynamic CRUD portals, interactive forms, online utilities, and digital tools.
@@ -56,7 +56,7 @@ I am a detail-oriented, dependable, and results-driven **Data Management Special
 - **Remote Execution:** Delivered remote data entry, web development, and reporting tasks for clients with high accuracy and minimal supervision.
 
 ### 🔹 Data Entry Operator / Computer Operator — *Govt. Graduate College (Women), Vehari*
-`06/02/2016 – 03/11/2023` *(7+ Years)*
+`06/02/2016 - 03/11/2023` *(7+ Years)*
 - Managed daily data entry, student records, admission databases, and institutional files with strict accuracy and data integrity.
 - Drafted and formatted official correspondence, letters, and administrative reports in **MS Word**.
 - Built structured spreadsheets, formulas, statistical summaries, and visual reports in **MS Excel**, plus presentations in **MS PowerPoint**.
@@ -65,7 +65,7 @@ I am a detail-oriented, dependable, and results-driven **Data Management Special
 ### 🔹 Data Entry Operator & Office Training — *Deputy Director Colleges, District Vehari*
 `1 Year`
 - Supported district-level academic and administrative record management, documentation, and reporting workflows.
-- Completed practical training in **Computer Applications, Office Automation, Emailing, MS Office, and PHP Web Development** *(ICT — EQF Level 4)*.
+- Completed practical training in **Computer Applications, Office Automation, Emailing, MS Office, and PHP Web Development** *(ICT - EQF Level 4)*.
 
 ---
 
@@ -112,12 +112,12 @@ Explore live demos, web applications, and repositories at **[mddilawar.github.io
 
 ## 📜 Education, Certifications & Training
 
-- 🎓 **BS in Computer Science (BS-CS)** — *University of Education, Lahore* `(2019–2023)`
-- 🏅 **Computer Application & Office Professional (PBTE / PVTI District Vehari)** — *Issued 29/01/2016*
+- 🎓 **BS in Computer Science (BS-CS)** - *University of Education, Lahore* `(2019-2023)`
+- 🏅 **Computer Application & Office Professional (PBTE / PVTI District Vehari)** - *Issued 29/01/2016*
   - Covered MS Word, advanced MS Excel (formulas, pivot tables, macros, charts, data validation), MS PowerPoint, data entry/cleaning/conversion, and PHP custom website development using HTML, CSS, JavaScript, and SQL.
-- 🌐 **DigiSkills Training Program (DSTP2.0-BATCH-02)** — *Issued 20/10/2022*
-  - **Search Engine Optimization (SEO)** — Certificate ID: `GHWW2XAMK`
-  - **Virtual Assistant** — Certificate ID: `WKJGATFMK`
+- 🌐 **DigiSkills Training Program (DSTP2.0-BATCH-02)** - *Issued 20/10/2022*
+  - **Search Engine Optimization (SEO)** - Certificate ID: `GHWW2XAMK`
+  - **Virtual Assistant** - Certificate ID: `WKJGATFMK`
   - Verifiable at [digiskills.pk/verify](https://digiskills.pk/verify)
 - 📌 **Additional Credentials & Focus Areas:** Microsoft Excel Certification, Remote Data Entry Certification, Data Management & Analytics Course, Data Entry Best Practices, and AI Tools / Workflow Automation.
 
@@ -143,7 +143,7 @@ Explore live demos, web applications, and repositories at **[mddilawar.github.io
 ## 📬 Contact & Links
 
 - 📧 **Email:** [mdhdilawardeo@gmail.com](mailto:mdhdilawardeo@gmail.com)
-- 📱 **Phone Numbers:** `+92 304 0010809` | `+92 330 9233029` | `+44 7927 458449`
+- 📱 **Phone Numbers:** `+92 304 0010809` | `+44 7927 458449`
 - 💬 **WhatsApp:** [Chat on WhatsApp](https://wa.me/447927458449?text=Hello)
 - 🌐 **Portfolio:** [https://mddilawar.github.io/](https://mddilawar.github.io/)
 - 💻 **GitHub:** [https://github.com/mddilawar](https://github.com/mddilawar)
@@ -155,5 +155,5 @@ Explore live demos, web applications, and repositories at **[mddilawar.github.io
 
 <div align="center">
   <h3>⭐ Open to Remote Data Entry, Excel Analytics, Administrative & Custom PHP Web Projects</h3>
-  <p><i>Thank you for visiting my profile — let's build clean data systems and practical web solutions together.</i></p>
+  <p><i>Thank you for visiting my profile - let's build clean data systems and practical web solutions together.</i></p>
 </div>
