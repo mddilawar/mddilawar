@@ -33,15 +33,25 @@
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I’m a **Data Management Specialist, Excel Automation Expert, and PHP Website Developer** with over **10 years of hands-on experience** working with data, spreadsheets, office systems, and custom websites.
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Turning+messy+data+into+clean%2C+automated+reports+%F0%9F%93%8A;Building+custom+PHP+%26+MySQL+websites+from+scratch+%F0%9F%8C%90;10%2B+Years+of+making+workflows+faster+%26+easier+%E2%9A%A1" alt="Typing Animation" />
+</div>
 
-Over the years, I’ve spent **7+ years** managing student records, admissions data, and official reports at **Govt. Graduate College (Women), Vehari**, along with **1 year** working with the **Deputy Director Colleges, District Vehari**. Along the way, I’ve helped clean up messy data, migrate records into better systems, collect and organize **500+ survey responses**, and build Excel macros and automated sheets that cut data processing time by **up to 30%**.
+Hey there! 👋 I'm **Muhammad Dilawar** — a Data Management Specialist, Excel Automation enthusiast, and Custom PHP Developer with **10+ years of hands-on experience**. I enjoy taking repetitive, time-consuming data tasks and turning them into smooth, automated systems, while building practical websites that simply work.
 
-Alongside data work, I build custom websites and web tools with **PHP, MySQL, HTML5, CSS3, and JavaScript**—including projects like **Adveie**, **Online Free Tools**, **OpenLearning LMS**, **Pakistan Mart**, **Natural Juice Vehari**, and **Sarmad Cabs Drive**.
+- 🎓 **The Foundation:** BS in Computer Science (**BS-CS**) from the *University of Education, Lahore*, backed by technical training (PBTE) and *DigiSkills* certifications in SEO & Virtual Assistance.
+- ⚡ **Real Impact:** Built custom Excel macros, Pivot Tables, and smart templates that cut data processing time by **up to 30%**.
+- 🗄️ **Data & Research:** Spent **8+ years** managing institutional records (*Govt. Graduate College* & *Deputy Director Colleges, Vehari*), migrating legacy systems, and analyzing **500+ survey responses**.
+- 🌐 **Web Craft:** I build responsive **PHP, MySQL, HTML5, CSS3 & JS** web apps — from custom CRUD portals to platforms like *Adveie*, *OpenLearning LMS*, and *Online Free Tools*.
+- 🤝 **Let's Connect:** Fluent in **English**, and native in **Urdu** & **Punjabi** — always open to remote, freelance, or team collaborations!
 
-I hold a **BS in Computer Science** from the **University of Education, Lahore (2019–2023)**, plus training in office applications, PHP web development, SEO, and virtual assistance. I’m easy to work with, reliable on deadlines, comfortable working remotely, and speak **English**, **Urdu**, and **Punjabi**.
+<div align="center">
+  <img src="https://img.shields.io/badge/Status-Open_for_Work-2ea44f?style=for-the-badge&logo=github" alt="Open for Work" />
+  <img src="https://img.shields.io/badge/Experience-10%2B_Years-0078D4?style=for-the-badge" alt="10+ Years Experience" />
+  <img src="https://img.shields.io/badge/Workflows-30%25_Faster-E65100?style=for-the-badge" alt="30% Faster" />
+</div>
 
 ---
 
