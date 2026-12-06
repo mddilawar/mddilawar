@@ -2,10 +2,10 @@
 
 **Remote Data Entry Operator • Excel Specialist • PHP Website Developer • Custom Website Developer • Data Management & Reporting**
 
-Vehari, Punjab, Pakistan | [Live Portfolio](https://mddilawar.github.io/)
+Visit My | [Live Portfolio](https://mddilawar.github.io/)
 
 ## About Me
-Detail-oriented professional with **7+ years** of experience in data entry, Excel automation, data management, and **PHP & Custom Website Development**. **BS in Computer Science** from **University of Education, Lahore** (2019-2023). Fluent in English, native in Urdu & Punjabi.
+Detail-oriented professional with **10+ years** of experience in data entry, Excel automation, data management, and **PHP & Custom Website Development**. **BS in Computer Science** from **University of Education, Lahore** (2019-2023). Fluent in English, native in Urdu & Punjabi.
 
 ## Experience
 - **Data Entry Operator / Computer Operator** — Govt. Graduate College (Women), Vehari (7 Years)
