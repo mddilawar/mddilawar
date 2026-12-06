@@ -23,10 +23,10 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Experience-10+_Years-success?style=flat-square" alt="Experience" />
-  <img src="https://img.shields.io/badge/Processing_Time_Saved-Up_to_30%25-blue?style=flat-square" alt="Efficiency" />
-  <img src="https://img.shields.io/badge/Location-Vehari_%26_Lahore,_Pakistan-orange?style=flat-square" alt="Location" />
-  <img src="https://img.shields.io/badge/Work_Style-Remote_%7C_On--Site_%7C_Freelance-purple?style=flat-square" alt="Work Style" />
+  <img src="https://img.shields.io/badge/Experience-10+_Years-2ea44f?style=for-the-badge" alt="Experience" />
+  <img src="https://img.shields.io/badge/Processing_Time_Saved-Up_to_30%25-0078D4?style=for-the-badge" alt="Efficiency" />
+  <img src="https://img.shields.io/badge/Location-Vehari_%26_Lahore,_Pakistan-E65100?style=for-the-badge" alt="Location" />
+  <img src="https://img.shields.io/badge/Work_Style-Remote_%7C_On--Site_%7C_Freelance-6A1B9A?style=for-the-badge" alt="Work Style" />
 </p>
 
 </div>
@@ -35,9 +35,9 @@
 
 ## 👨‍💻 About Me
 
-I am a detail-oriented, dependable, and results-driven **Data Management Specialist, Excel Automation Expert, and PHP Custom Website Developer** with **10+ years of practical experience** handling high-volume records, administrative workflows, data cleaning, and database-backed web applications.
+Detail-oriented, dependable, and results-driven **Data Management Specialist, Excel Automation Expert, and PHP Custom Website Developer** with **10+ years of practical experience** in high-accuracy data entry, Excel automation, database management, and custom web development.
 
-- 🎓 **Academic Background:** Bachelor of Science in Computer Science (**BS-CS**) *University of Education, Lahore (2019–2023)*
+- 🎓 **Academic Background:** Bachelor of Science in Computer Science (**BS-CS**) - *University of Education, Lahore (2019–2023)*
 - ⚡ **Workflow Impact:** Built automated Excel templates, macros, and structured workflows that reduced data processing time by **up to 30%**.
 - 📊 **Data & Research Scale:** Managed institutional databases, migrated legacy records, and collected/analyzed **500+ survey responses** with high accuracy.
 - 🌐 **Web & Software Craft:** Build responsive custom PHP/MySQL websites, dynamic CRUD portals, interactive forms, online utilities, and digital tools.
@@ -55,33 +55,78 @@ I am a detail-oriented, dependable, and results-driven **Data Management Special
 - **Survey Data Operations:** Collected, verified, and analyzed **500+ survey records** for structured academic and research reporting.
 - **Remote Execution:** Delivered remote data entry, web development, and reporting tasks for clients with high accuracy and minimal supervision.
 
-### 🔹 Data Entry Operator / Computer Operator — *Govt. Graduate College (Women), Vehari*
-`06/02/2016 - 03/11/2023` *(7+ Years)*
+### 🔹 Data Entry Operator / Computer Operator - *Govt. Graduate College (Women), Vehari*
+`06/02/2016 – 03/11/2023` *(7+ Years)*
 - Managed daily data entry, student records, admission databases, and institutional files with strict accuracy and data integrity.
 - Drafted and formatted official correspondence, letters, and administrative reports in **MS Word**.
 - Built structured spreadsheets, formulas, statistical summaries, and visual reports in **MS Excel**, plus presentations in **MS PowerPoint**.
 - Coordinated across college departments to meet deadlines, resolve data discrepancies, and maintain clean digital archives.
 
-### 🔹 Data Entry Operator & Office Training — *Deputy Director Colleges, District Vehari*
+### 🔹 Data Entry Operator & Office Training - *Deputy Director Colleges, District Vehari*
 `1 Year`
 - Supported district-level academic and administrative record management, documentation, and reporting workflows.
 - Completed practical training in **Computer Applications, Office Automation, Emailing, MS Office, and PHP Web Development** *(ICT - EQF Level 4)*.
 
 ---
 
-## 🚀 Featured Projects & Portfolio
+## 🚀 Featured Projects, Websites & Links
 
-Explore live demos, web applications, and repositories at **[mddilawar.github.io](https://mddilawar.github.io/)** and **[github.com/mddilawar](https://github.com/mddilawar)**:
+Explore live demos, web applications, and repositories across **[mddilawar.github.io](https://mddilawar.github.io/)** and **[github.com/mddilawar](https://github.com/mddilawar)**:
 
-| Project | Domain / Category | Highlights |
-| :--- | :--- | :--- |
-| **Adveie** | Custom PHP Web Platform | Custom PHP architecture, dynamic pages, and structured web modules |
-| **Online Free Tools** | Web Utilities Suite | Collection of practical browser-based utilities and productivity tools |
-| **OpenLearning LMS** | Learning Management System | Educational platform for structured course and learning workflows |
-| **Pakistan Mart** | E-Commerce Platform | Commercial product catalog and online shopping web experience |
-| **Natural Juice Vehari** | Local Brand Website | Business showcase for a regional natural juice brand |
-| **Sarmad Cabs Drive** | Service & Mobility Platform | Service-oriented web presence for cab and driving operations |
-| **Custom Client Sites & Software** | Web, Video & Utility Tools | Custom client builds, video editor, and GitHub software/utility projects |
+<table width="100%">
+  <thead>
+    <tr bgcolor="#1F4E78">
+      <th><font color="#FFFFFF">🌐 Project / Website</font></th>
+      <th><font color="#FFFFFF">🏷️ Category</font></th>
+      <th><font color="#FFFFFF">✨ Key Highlights</font></th>
+      <th><font color="#FFFFFF">🔗 Link</font></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr bgcolor="#F4F8FB">
+      <td><strong>Adveie</strong></td>
+      <td><img src="https://img.shields.io/badge/Custom_PHP-777BB4?style=flat-square" alt="Custom PHP" /></td>
+      <td>Custom PHP web platform, dynamic pages, and structured modules</td>
+      <td><a href="https://mddilawar.github.io/">🌐 Portfolio Demo</a></td>
+    </tr>
+    <tr bgcolor="#FFFFFF">
+      <td><strong>Online Free Tools</strong></td>
+      <td><img src="https://img.shields.io/badge/Web_Utilities-00897B?style=flat-square" alt="Web Utilities" /></td>
+      <td>Collection of practical online utilities and productivity tools</td>
+      <td><a href="https://mddilawar.github.io/">🛠️ View Tools</a></td>
+    </tr>
+    <tr bgcolor="#F4F8FB">
+      <td><strong>OpenLearning LMS</strong></td>
+      <td><img src="https://img.shields.io/badge/EdTech_LMS-3949AB?style=flat-square" alt="EdTech LMS" /></td>
+      <td>Learning management platform for structured courses and study workflows</td>
+      <td><a href="https://mddilawar.github.io/">📚 Explore LMS</a></td>
+    </tr>
+    <tr bgcolor="#FFFFFF">
+      <td><strong>Pakistan Mart</strong></td>
+      <td><img src="https://img.shields.io/badge/E--Commerce-D81B60?style=flat-square" alt="E-Commerce" /></td>
+      <td>Online shopping and product showcase web platform</td>
+      <td><a href="https://mddilawar.github.io/">🛒 Visit Store</a></td>
+    </tr>
+    <tr bgcolor="#F4F8FB">
+      <td><strong>Natural Juice Vehari</strong></td>
+      <td><img src="https://img.shields.io/badge/Local_Brand-43A047?style=flat-square" alt="Local Brand" /></td>
+      <td>Dedicated business website for a regional natural juice brand</td>
+      <td><a href="https://mddilawar.github.io/">🥤 View Site</a></td>
+    </tr>
+    <tr bgcolor="#FFFFFF">
+      <td><strong>Sarmad Cabs Drive</strong></td>
+      <td><img src="https://img.shields.io/badge/Transport_Service-FB8C00?style=flat-square" alt="Transport Service" /></td>
+      <td>Service-oriented web presence for cab and driving services</td>
+      <td><a href="https://mddilawar.github.io/">🚗 View Project</a></td>
+    </tr>
+    <tr bgcolor="#F4F8FB">
+      <td><strong>Custom Client Sites & Software</strong></td>
+      <td><img src="https://img.shields.io/badge/Web_%26_Software-181717?style=flat-square" alt="Web & Software" /></td>
+      <td>Private client websites, video editor, and GitHub software utilities</td>
+      <td><a href="https://github.com/mddilawar">💻 GitHub Repos</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
@@ -112,7 +157,7 @@ Explore live demos, web applications, and repositories at **[mddilawar.github.io
 
 ## 📜 Education, Certifications & Training
 
-- 🎓 **BS in Computer Science (BS-CS)** - *University of Education, Lahore* `(2019-2023)`
+- 🎓 **BS in Computer Science (BS-CS)** - *University of Education, Lahore* `(2019–2023)`
 - 🏅 **Computer Application & Office Professional (PBTE / PVTI District Vehari)** - *Issued 29/01/2016*
   - Covered MS Word, advanced MS Excel (formulas, pivot tables, macros, charts, data validation), MS PowerPoint, data entry/cleaning/conversion, and PHP custom website development using HTML, CSS, JavaScript, and SQL.
 - 🌐 **DigiSkills Training Program (DSTP2.0-BATCH-02)** - *Issued 20/10/2022*
@@ -143,7 +188,7 @@ Explore live demos, web applications, and repositories at **[mddilawar.github.io
 ## 📬 Contact & Links
 
 - 📧 **Email:** [mdhdilawardeo@gmail.com](mailto:mdhdilawardeo@gmail.com)
-- 📱 **Phone Numbers:** `+92 304 0010809` | `+44 7927 458449`
+- 📱 **Phone Numbers:** `+92 304 0010809`| `+44 7927 458449`
 - 💬 **WhatsApp:** [Chat on WhatsApp](https://wa.me/447927458449?text=Hello)
 - 🌐 **Portfolio:** [https://mddilawar.github.io/](https://mddilawar.github.io/)
 - 💻 **GitHub:** [https://github.com/mddilawar](https://github.com/mddilawar)
