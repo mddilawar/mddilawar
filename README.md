@@ -187,14 +187,57 @@ Explore live demos, web applications, and repositories across **[mddilawar.githu
 
 ## 📬 Contact & Links
 
-- 📧 **Email:** [mdhdilawardeo@gmail.com](mailto:mdhdilawardeo@gmail.com)
-- 📱 **Phone Numbers:** `+92 304 0010809`| `+44 7927 458449`
-- 💬 **WhatsApp:** [Chat on WhatsApp](https://wa.me/447927458449?text=Hello)
-- 🌐 **Portfolio:** [https://mddilawar.github.io/](https://mddilawar.github.io/)
-- 💻 **GitHub:** [https://github.com/mddilawar](https://github.com/mddilawar)
-- 💼 **LinkedIn:** [https://www.linkedin.com/in/muhammad-dilawar-vhr/](https://www.linkedin.com/in/muhammad-dilawar-vhr/)
-- 📷 **Instagram:** [https://www.instagram.com/mdhilawar/](https://www.instagram.com/mdhilawar/)
-- 📘 **Facebook:** [https://www.facebook.com/mdh.dilawar](https://www.facebook.com/mdh.dilawar)
+<table width="100%">
+  <thead>
+    <tr bgcolor="#1F4E78">
+      <th><font color="#FFFFFF">📌 Channel</font></th>
+      <th><font color="#FFFFFF">🏷️ Type</font></th>
+      <th><font color="#FFFFFF">🔗 Details / Link</font></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr bgcolor="#F4F8FB">
+      <td><strong>📧 Email</strong></td>
+      <td><img src="https://img.shields.io/badge/Direct_Mail-D14836?style=flat-square" alt="Direct Mail" /></td>
+      <td><a href="mailto:mdhdilawardeo@gmail.com">mdhdilawardeo@gmail.com</a></td>
+    </tr>
+    <tr bgcolor="#FFFFFF">
+      <td><strong>📱 Phone Numbers</strong></td>
+      <td><img src="https://img.shields.io/badge/Voice_%26_SMS-00897B?style=flat-square" alt="Voice & SMS" /></td>
+      <td><code>+92 304 0010809</code> | <code>+44 7927 458449</code></td>
+    </tr>
+    <tr bgcolor="#F4F8FB">
+      <td><strong>💬 WhatsApp</strong></td>
+      <td><img src="https://img.shields.io/badge/Instant_Chat-25D366?style=flat-square" alt="Instant Chat" /></td>
+      <td><a href="https://wa.me/447927458449?text=Hello">Chat on WhatsApp</a></td>
+    </tr>
+    <tr bgcolor="#FFFFFF">
+      <td><strong>🌐 Portfolio</strong></td>
+      <td><img src="https://img.shields.io/badge/Live_Showcase-0A66C2?style=flat-square" alt="Live Showcase" /></td>
+      <td><a href="https://mddilawar.github.io/">https://mddilawar.github.io/</a></td>
+    </tr>
+    <tr bgcolor="#F4F8FB">
+      <td><strong>💻 GitHub</strong></td>
+      <td><img src="https://img.shields.io/badge/Code_%26_Repos-181717?style=flat-square" alt="Code & Repos" /></td>
+      <td><a href="https://github.com/mddilawar">https://github.com/mddilawar</a></td>
+    </tr>
+    <tr bgcolor="#FFFFFF">
+      <td><strong>💼 LinkedIn</strong></td>
+      <td><img src="https://img.shields.io/badge/Professional-0077B5?style=flat-square" alt="Professional" /></td>
+      <td><a href="https://www.linkedin.com/in/muhammad-dilawar-vhr/">https://www.linkedin.com/in/muhammad-dilawar-vhr/</a></td>
+    </tr>
+    <tr bgcolor="#F4F8FB">
+      <td><strong>📷 Instagram</strong></td>
+      <td><img src="https://img.shields.io/badge/Social-E4405F?style=flat-square" alt="Social" /></td>
+      <td><a href="https://www.instagram.com/mdhilawar/">https://www.instagram.com/mdhilawar/</a></td>
+    </tr>
+    <tr bgcolor="#FFFFFF">
+      <td><strong>📘 Facebook</strong></td>
+      <td><img src="https://img.shields.io/badge/Community-1877F2?style=flat-square" alt="Community" /></td>
+      <td><a href="https://www.facebook.com/mdh.dilawar">https://www.facebook.com/mdh.dilawar</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
