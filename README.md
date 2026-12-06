@@ -1,8 +1,8 @@
 <div align="center">
 
-# 👋 Hi, I'm Muhammad Dilawar
+# 🌟👋✨ Hi, I'm **Muhammad Dilawar** ✨👋🌟
 
-### 💻 Remote Data Entry Operator • 📊 Excel Specialist & Automation • 🌐 PHP & Custom Website Developer • 🗄️ Data Management & Reporting
+### 💻 *Remote Data Entry Operator* 🔹 📊 *Excel Specialist & Workflow Automation* 🔹 🌐 *PHP & Custom Website Developer* 🔹 🗄️ *Data Management & Reporting* 🔹 📈 *Smart Analytics & Digital Solutions* 🚀
 
 <p>
   <a href="https://mddilawar.github.io/" target="_blank">
