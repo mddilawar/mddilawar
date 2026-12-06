@@ -93,31 +93,31 @@ Explore live demos, web applications, and repositories across **[mddilawar.githu
       <td><strong>Online Free Tools</strong></td>
       <td><img src="https://img.shields.io/badge/Web_Utilities-00897B?style=flat-square" alt="Web Utilities" /></td>
       <td>Collection of practical online utilities and productivity tools</td>
-      <td><a href="https://mddilawar.github.io/">🛠️ View Tools</a></td>
+      <td><a href="https://onlinefreetools.adveie.com/">🛠️ View Tools</a></td>
     </tr>
     <tr bgcolor="#F4F8FB">
       <td><strong>OpenLearning LMS</strong></td>
       <td><img src="https://img.shields.io/badge/EdTech_LMS-3949AB?style=flat-square" alt="EdTech LMS" /></td>
       <td>Learning management platform for structured courses and study workflows</td>
-      <td><a href="https://mddilawar.github.io/">📚 Explore LMS</a></td>
+      <td><a href="https://openlearninglms.adveie.com/">📚 Explore LMS</a></td>
     </tr>
     <tr bgcolor="#FFFFFF">
       <td><strong>Pakistan Mart</strong></td>
       <td><img src="https://img.shields.io/badge/E--Commerce-D81B60?style=flat-square" alt="E-Commerce" /></td>
       <td>Online shopping and product showcase web platform</td>
-      <td><a href="https://mddilawar.github.io/">🛒 Visit Store</a></td>
+      <td><a href="https://pakistanmart.adveie.com/">🛒 Visit Store</a></td>
     </tr>
     <tr bgcolor="#F4F8FB">
       <td><strong>Natural Juice Vehari</strong></td>
       <td><img src="https://img.shields.io/badge/Local_Brand-43A047?style=flat-square" alt="Local Brand" /></td>
       <td>Dedicated business website for a regional natural juice brand</td>
-      <td><a href="https://mddilawar.github.io/">🥤 View Site</a></td>
+      <td><a href="https://naturaljuicevehari.site.je/">🥤 View Site</a></td>
     </tr>
     <tr bgcolor="#FFFFFF">
       <td><strong>Sarmad Cabs Drive</strong></td>
       <td><img src="https://img.shields.io/badge/Transport_Service-FB8C00?style=flat-square" alt="Transport Service" /></td>
       <td>Service-oriented web presence for cab and driving services</td>
-      <td><a href="https://mddilawar.github.io/">🚗 View Project</a></td>
+      <td><a href="https://sarmadcabsdrive.site.je/">🚗 View Project</a></td>
     </tr>
     <tr bgcolor="#F4F8FB">
       <td><strong>Custom Client Sites & Software</strong></td>
