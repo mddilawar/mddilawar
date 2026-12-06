@@ -168,40 +168,78 @@ Explore live demos, web applications, and repositories across **[mddilawar.githu
 
 ---
 
-## 📈 GitHub Activity & Profile Showcase
+## 📈 Live Profile Activity, Skill Bars & Visual Showcase
 
 <div align="center">
 
-  <!-- Animated Typing Banner -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=38BDF8&center=true&vCenter=true&random=false&width=720&lines=Remote+Data+Entry+%26+Excel+Automation+Expert;Custom+PHP+%26+MySQL+Website+Developer;10%2B+Years+Experience+%7C+Up+to+30%25+Faster+Workflows" alt="Muhammad Dilawar Animated Banner" />
-
-  <br/><br/>
-
-  <!-- GitHub Contribution Chart (Simple & Fast) -->
+  <!-- Animated Typing Header -->
   <a href="https://github.com/mddilawar">
-    <img src="https://ghchart.rshah.org/38BDF8/mddilawar" alt="mddilawar GitHub Contribution Chart" width="100%" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=70&lines=Muhammad+Dilawar+%7C+Data+%26+Excel+Automation+Expert;Custom+PHP+%26+MySQL+Web+Developer+%7C+10%2B+Yrs+Exp" alt="Animated Typing Showcase" />
   </a>
 
   <br/><br/>
 
-  <!-- GitHub Profile Trophies -->
-  <img src="https://github-profile-trophy.vercel.app/?username=mddilawar&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10" alt="mddilawar GitHub Trophies" width="100%" />
-
-  <br/><br/>
-
-  <!-- Direct Quick Links & Profile Highlights -->
+  <!-- Live GitHub Profile Counter Badges (Fast & Reliable) -->
   <p>
-    <a href="https://github.com/mddilawar?tab=repositories">
-      <img src="https://img.shields.io/badge/📦_View_All_Repositories-1F4E78?style=for-the-badge" alt="View All Repositories" />
+    <a href="https://github.com/mddilawar">
+      <img src="https://img.shields.io/github/followers/mddilawar?label=Followers&style=for-the-badge&color=0EA5E9&labelColor=0F172A" alt="GitHub Followers" />
     </a>
-    <a href="https://github.com/mddilawar?tab=stars">
-      <img src="https://img.shields.io/badge/⭐_Starred_Projects-B45309?style=for-the-badge" alt="Starred Projects" />
+    <a href="https://github.com/mddilawar?tab=repositories">
+      <img src="https://img.shields.io/github/v/release/mddilawar/mddilawar?label=Profile+Status&style=for-the-badge&color=10B981&labelColor=0F172A&logo=github" onerror="this.src='https://img.shields.io/badge/Profile-Active_%26_Live-10B981?style=for-the-badge&labelColor=0F172A&logo=github'" alt="Profile Status" />
     </a>
     <a href="https://mddilawar.github.io/">
-      <img src="https://img.shields.io/badge/🌐_Live_Portfolio-0F766E?style=for-the-badge" alt="Live Portfolio" />
+      <img src="https://img.shields.io/badge/Live_Portfolio-Online-F59E0B?style=for-the-badge&labelColor=0F172A&logo=google-chrome&logoColor=white" alt="Portfolio Online" />
     </a>
   </p>
 
+</div>
+
+### 📊 Visual Expertise & Workflow Chart
+
+<table width="100%">
+  <thead>
+    <tr bgcolor="#0F172A">
+      <th width="28%"><font color="#38BDF8">🎯 Core Domain</font></th>
+      <th width="52%"><font color="#38BDF8">📈 Proficiency & Impact Chart</font></th>
+      <th width="20%"><font color="#38BDF8">⚡ Highlight</font></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr bgcolor="#F8FAFC">
+      <td><strong>📊 MS Excel & Automation</strong></td>
+      <td>
+        <img src="https://geps.dev/progress/96?title=Excel%20Macros%2C%20Pivots%20%26%20Dashboards" alt="Excel Progress Chart" />
+      </td>
+      <td><img src="https://img.shields.io/badge/-30%25_Time-16A34A?style=flat-square" alt="30% Time Saved" /></td>
+    </tr>
+    <tr bgcolor="#FFFFFF">
+      <td><strong>🗄️ Data Entry & Cleaning</strong></td>
+      <td>
+        <img src="https://geps.dev/progress/98?title=Data%20Entry%2C%20Cleansing%20%26%20Migration" alt="Data Entry Progress Chart" />
+      </td>
+      <td><img src="https://img.shields.io/badge/500%2B-Surveys-0284C7?style=flat-square" alt="500+ Surveys" /></td>
+    </tr>
+    <tr bgcolor="#F8FAFC">
+      <td><strong>🌐 Custom PHP & MySQL</strong></td>
+      <td>
+        <img src="https://geps.dev/progress/88?title=PHP%2C%20HTML5%2C%20CSS3%2C%20JS%20%26%20SQL" alt="PHP Progress Chart" />
+      </td>
+      <td><img src="https://img.shields.io/badge/CRUD_%26-LMS-7C3AED?style=flat-square" alt="CRUD & LMS" /></td>
+    </tr>
+    <tr bgcolor="#FFFFFF">
+      <td><strong>📝 MS Office & Reporting</strong></td>
+      <td>
+        <img src="https://geps.dev/progress/95?title=Word%2C%20PowerPoint%2C%20Sheets%20%26%20Docs" alt="Office Progress Chart" />
+      </td>
+      <td><img src="https://img.shields.io/badge/10%2B_Yrs-Exp-EA580C?style=flat-square" alt="10+ Years Exp" /></td>
+    </tr>
+  </tbody>
+</table>
+
+### 🔄 Live Workflow & Delivery Pipeline (Animated SVG)
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2400&pause=700&color=34D399&center=true&vCenter=true&repeat=true&width=760&height=42&lines=%5B1.+Raw+Data+%2F+Req%5D+---+Cleaning+%26+Validation+---+Excel+Macros+%2F+PHP+Build+---+Verified+Delivery" alt="Live Workflow Pipeline" />
 </div>
 
 ## 🌱 Interests & Continuous Learning
