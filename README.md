@@ -178,24 +178,24 @@ Explore live demos, web applications, and repositories across **[mddilawar.githu
 
 ---
 
-## 📈 Live Profile Activity, Skill Bars & Visual Showcase
+## 📈 Live Activity, Core Strengths & Workflow
 
 <div align="center">
 
   <!-- Animated Typing Header -->
   <a href="https://github.com/mddilawar">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=70&lines=Muhammad+Dilawar+%7C+Data+%26+Excel+Automation+Expert;Custom+PHP+%26+MySQL+Web+Developer+%7C+10%2B+Yrs+Exp" alt="Animated Typing Showcase" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Turning+raw+data+into+clean%2C+automated+insights+%F0%9F%93%8A;Building+fast%2C+reliable+PHP+%26+MySQL+web+apps+%F0%9F%8C%90;10%2B+Years+of+making+daily+workflows+effortless+%E2%9A%A1" alt="Live Skill Showcase" />
   </a>
 
   <br/><br/>
 
-  <!-- Live GitHub Profile Counter Badges (Fast & Reliable) -->
+  <!-- Live Status Badges -->
   <p>
     <a href="https://github.com/mddilawar">
       <img src="https://img.shields.io/github/followers/mddilawar?label=Followers&style=for-the-badge&color=0EA5E9&labelColor=0F172A" alt="GitHub Followers" />
     </a>
     <a href="https://github.com/mddilawar?tab=repositories">
-      <img src="https://img.shields.io/github/v/release/mddilawar/mddilawar?label=Profile+Status&style=for-the-badge&color=10B981&labelColor=0F172A&logo=github" onerror="this.src='https://img.shields.io/badge/Profile-Active_%26_Live-10B981?style=for-the-badge&labelColor=0F172A&logo=github'" alt="Profile Status" />
+      <img src="https://img.shields.io/badge/Repositories-Active_%26_Updated-10B981?style=for-the-badge&labelColor=0F172A&logo=github" alt="Repositories" />
     </a>
     <a href="https://mddilawar.github.io/">
       <img src="https://img.shields.io/badge/Live_Portfolio-Online-F59E0B?style=for-the-badge&labelColor=0F172A&logo=google-chrome&logoColor=white" alt="Portfolio Online" />
@@ -204,52 +204,44 @@ Explore live demos, web applications, and repositories across **[mddilawar.githu
 
 </div>
 
-### 📊 Visual Expertise & Workflow Chart
+### 🎯 Where I Add the Most Value
 
 <table width="100%">
   <thead>
     <tr bgcolor="#0F172A">
-      <th width="28%"><font color="#38BDF8">🎯 Core Domain</font></th>
-      <th width="52%"><font color="#38BDF8">📈 Proficiency & Impact Chart</font></th>
-      <th width="20%"><font color="#38BDF8">⚡ Highlight</font></th>
+      <th align="left" width="28%"><font color="#38BDF8">💡 Focus Area</font></th>
+      <th align="left" width="52%"><font color="#38BDF8">🛠️ What I Actually Do</font></th>
+      <th align="center" width="20%"><font color="#38BDF8">⚡ Real Impact</font></th>
     </tr>
   </thead>
   <tbody>
     <tr bgcolor="#F8FAFC">
-      <td><strong>📊 MS Excel & Automation</strong></td>
-      <td>
-        <img src="https://geps.dev/progress/96?title=Excel%20Macros%2C%20Pivots%20%26%20Dashboards" alt="Excel Progress Chart" />
-      </td>
-      <td><img src="https://img.shields.io/badge/-30%25_Time-16A34A?style=flat-square" alt="30% Time Saved" /></td>
+      <td><strong>📊 Excel & Automation</strong></td>
+      <td><code>█████████░ 96%</code> — Macros, Pivot Tables & live dashboards</td>
+      <td align="center"><img src="https://img.shields.io/badge/30%25_Faster-16A34A?style=flat-square" alt="30% Faster" /></td>
     </tr>
     <tr bgcolor="#FFFFFF">
-      <td><strong>🗄️ Data Entry & Cleaning</strong></td>
-      <td>
-        <img src="https://geps.dev/progress/98?title=Data%20Entry%2C%20Cleansing%20%26%20Migration" alt="Data Entry Progress Chart" />
-      </td>
-      <td><img src="https://img.shields.io/badge/500%2B-Surveys-0284C7?style=flat-square" alt="500+ Surveys" /></td>
+      <td><strong>🗄️ Data & Records</strong></td>
+      <td><code>██████████ 98%</code> — High-accuracy entry, cleaning & migration</td>
+      <td align="center"><img src="https://img.shields.io/badge/500%2B_Surveys-0284C7?style=flat-square" alt="500+ Surveys" /></td>
     </tr>
     <tr bgcolor="#F8FAFC">
-      <td><strong>🌐 Custom PHP & MySQL</strong></td>
-      <td>
-        <img src="https://geps.dev/progress/88?title=PHP%2C%20HTML5%2C%20CSS3%2C%20JS%20%26%20SQL" alt="PHP Progress Chart" />
-      </td>
-      <td><img src="https://img.shields.io/badge/CRUD_%26-LMS-7C3AED?style=flat-square" alt="CRUD & LMS" /></td>
+      <td><strong>🌐 PHP & MySQL Web</strong></td>
+      <td><code>█████████░ 88%</code> — Custom CRUD portals, forms & web apps</td>
+      <td align="center"><img src="https://img.shields.io/badge/Full_Stack-7C3AED?style=flat-square" alt="Full Stack" /></td>
     </tr>
     <tr bgcolor="#FFFFFF">
-      <td><strong>📝 MS Office & Reporting</strong></td>
-      <td>
-        <img src="https://geps.dev/progress/95?title=Word%2C%20PowerPoint%2C%20Sheets%20%26%20Docs" alt="Office Progress Chart" />
-      </td>
-      <td><img src="https://img.shields.io/badge/10%2B_Yrs-Exp-EA580C?style=flat-square" alt="10+ Years Exp" /></td>
+      <td><strong>📝 Office & Reporting</strong></td>
+      <td><code>█████████░ 95%</code> — Clean docs, sheets & executive decks</td>
+      <td align="center"><img src="https://img.shields.io/badge/10%2B_Years-EA580C?style=flat-square" alt="10+ Years" /></td>
     </tr>
   </tbody>
 </table>
 
-### 🔄 Live Workflow & Delivery Pipeline (Animated SVG)
+### 🔄 How Every Project Flows
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2400&pause=700&color=34D399&center=true&vCenter=true&repeat=true&width=760&height=42&lines=%5B1.+Raw+Data+%2F+Req%5D+---+Cleaning+%26+Validation+---+Excel+Macros+%2F+PHP+Build+---+Verified+Delivery" alt="Live Workflow Pipeline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2400&pause=800&color=34D399&center=true&vCenter=true&width=720&lines=%F0%9F%93%A5+Raw+Data+%2F+Idea+%E2%9E%94+%F0%9F%A7%B9+Clean+%26+Structure+%E2%9E%94+%E2%9A%99%EF%B8%8F+Automate+%2F+Build+%E2%9E%94+%E2%9C%85+On-Time+Delivery" alt="Live Workflow Pipeline" />
 </div>
 
 ## 🌱 Interests & Continuous Learning
