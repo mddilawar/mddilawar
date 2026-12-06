@@ -33,17 +33,15 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I am a detail-oriented, dependable, and results-driven **Data Management Specialist, Excel Automation & Reporting Expert, and Custom PHP Website Developer** with **10+ years of practical experience** turning complex raw data into clean insights and building practical, database-driven web applications.
+I’m a **Data Management Specialist, Excel Automation Expert, and PHP Website Developer** with over **10 years of hands-on experience** working with data, spreadsheets, office systems, and custom websites.
 
-Whether working with institutional records, building automated spreadsheet systems, or developing custom websites from scratch, I focus on **high accuracy, speed, clarity, and reliable delivery**—for remote teams, businesses, and independent clients alike.
+Over the years, I’ve spent **7+ years** managing student records, admissions data, and official reports at **Govt. Graduate College (Women), Vehari**, along with **1 year** working with the **Deputy Director Colleges, District Vehari**. Along the way, I’ve helped clean up messy data, migrate records into better systems, collect and organize **500+ survey responses**, and build Excel macros and automated sheets that cut data processing time by **up to 30%**.
 
-- 🎓 **Education & Training:** Bachelor of Science in Computer Science (**BS-CS**) from the *University of Education, Lahore (2019–2023)*, complemented by practical training in *Computer Applications, Office Automation, and PHP Web Development* (PBTE / Deputy Director Colleges, Vehari) plus *DigiSkills* certifications in **SEO** and **Virtual Assistance**.
-- ⚡ **Measurable Workflow Impact:** Designed automated Excel templates, **Pivot Tables, Macros, and dynamic reporting sheets** that reduced data processing time by **up to 30%** while minimizing manual errors.
-- 🗄️ **Data Operations, Migration & Research:** Managed large-scale academic and administrative records across **7+ years at Govt. Graduate College (Women), Vehari** and **1 year with Deputy Director Colleges, District Vehari**, led legacy data migrations, cleaned multi-format files (Excel, CSV, PDF, OCR), and collected/analyzed **500+ survey responses**.
-- 🌐 **Custom Web & Digital Solutions:** Developed responsive custom **PHP, MySQL, HTML5, CSS3, and JavaScript** websites, interactive forms, CRUD record portals, online utilities, and platforms such as **Adveie**, **Online Free Tools**, **OpenLearning LMS**, **Pakistan Mart**, **Natural Juice Vehari**, and **Sarmad Cabs Drive**.
-- 🤝 **Work Ethic & Collaboration:** Comfortable working independently with minimal supervision across remote, freelance, or on-site roles—strong communicator, organized under tight deadlines, and fluent in **English** (Fluent), **Urdu** (Native), and **Punjabi** (Native).
+Alongside data work, I build custom websites and web tools with **PHP, MySQL, HTML5, CSS3, and JavaScript**—including projects like **Adveie**, **Online Free Tools**, **OpenLearning LMS**, **Pakistan Mart**, **Natural Juice Vehari**, and **Sarmad Cabs Drive**.
+
+I hold a **BS in Computer Science** from the **University of Education, Lahore (2019–2023)**, plus training in office applications, PHP web development, SEO, and virtual assistance. I’m easy to work with, reliable on deadlines, comfortable working remotely, and speak **English**, **Urdu**, and **Punjabi**.
 
 ---
 
