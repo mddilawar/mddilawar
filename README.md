@@ -168,13 +168,34 @@ Explore live demos, web applications, and repositories across **[mddilawar.githu
 
 ---
 
-## 📈 GitHub Activity & Stats
+## 📈 GitHub Activity, Live Graphs & Animations
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mddilawar&show_icons=true&theme=tokyonight&hide_border=true" alt="Muhammad Dilawar GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mddilawar&theme=tokyonight&hide_border=true" alt="Muhammad Dilawar GitHub Streak" />
-</div>
 
+  <!-- Animated Typing / Status Banner -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=720&lines=Data+Entry+%26+Excel+Automation+Specialist;Custom+PHP+%26+MySQL+Web+Developer;10%2B+Years+Experience+%7C+30%25+Faster+Workflows" alt="Animated Typing Banner" />
+
+  <br/><br/>
+
+  <!-- Animated Stats & Top Languages -->
+  <img src="https://github-readme-stats.vercel.app/api?username=mddilawar&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F472B6&text_color=E2E8F0&cache_seconds=1800" alt="Muhammad Dilawar Animated GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mddilawar&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&cache_seconds=1800" alt="Top Languages Graph" />
+
+  <br/><br/>
+
+  <!-- Live Contribution Activity Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mddilawar&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=A855F7&point=F472B6&area=true&area_color=38BDF8" alt="Live GitHub Activity Graph" width="100%" />
+
+  <br/><br/>
+
+  <!-- Animated Contribution Snake (Requires GitHub Action Workflow below) -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mddilawar/mddilawar/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mddilawar/mddilawar/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated GitHub Contribution Snake" src="https://raw.githubusercontent.com/mddilawar/mddilawar/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+
+</div>
 ---
 
 ## 🌱 Interests & Continuous Learning
