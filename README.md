@@ -2,8 +2,6 @@
 
 **Remote Data Entry Operator • Excel Specialist • PHP Website Developer • Custom Website Developer • Data Management & Reporting**
 
-<img src="https://raw.githubusercontent.com/mddilawar/PORTFOLIO/main/staff_1_1fa0420a.png" alt="Muhammad Dilawar" width="140" />
-
 Vehari, Punjab, Pakistan | [Live Portfolio](https://mddilawar.github.io/)
 
 ## About Me
@@ -11,7 +9,7 @@ Detail-oriented professional with **7+ years** of experience in data entry, Exce
 
 ## Experience
 - **Data Entry Operator / Computer Operator** — Govt. Graduate College (Women), Vehari (7 Years)
-- **Data Entry Operator** — Deputy Director Colleges, District Vehari (1 Year)
+- **Data Entry Operator** Deputy Director Colleges, District Vehari (1 Year)
 
 ## Education, Skills & Certifications
 - **Education:** BS in Computer Science, University of Education, Lahore (2019-2023)
