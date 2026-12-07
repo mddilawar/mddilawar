@@ -217,13 +217,13 @@ Explore live demos, web applications, and repositories across **[mddilawar.githu
   <tbody>
     <tr bgcolor="#F8FAFC">
       <td><strong>📊 Excel & Automation</strong></td>
-      <td><code>█████████░ 96%</code> - Macros, Pivot Tables & live dashboards</td>
+      <td><code>█████████░ 98%</code> - Macros, Pivot Tables & live dashboards</td>
       <td align="center"><img src="https://img.shields.io/badge/30%25_Faster-16A34A?style=flat-square" alt="30% Faster" /></td>
     </tr>
     <tr bgcolor="#FFFFFF">
       <td><strong>🗄️ Data & Records</strong></td>
-      <td><code>██████████ 98%</code> - High-accuracy entry, cleaning & migration</td>
-      <td align="center"><img src="https://img.shields.io/badge/500%2B_Surveys-0284C7?style=flat-square" alt="500+ Surveys" /></td>
+      <td><code>██████████ 99%</code> - High-accuracy entry, cleaning & migration</td>
+      <td align="center"><img src="https://img.shields.io/badge/500K%2B_Surveys-0284C7?style=flat-square" alt="500K+ Surveys" /></td>
     </tr>
     <tr bgcolor="#F8FAFC">
       <td><strong>🌐 PHP & MySQL Web</strong></td>
