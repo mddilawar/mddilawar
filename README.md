@@ -54,7 +54,7 @@
 
 # 👨‍💻 About Me
 
-I am **Muhammad Dilawar**, a Computer Science graduate, Data Management Specialist, Excel Automation Expert, and Custom PHP Developer with over **8 years of professional experience**.
+I am **Muhammad Dilawar**, a Computer Science graduate, Data Management Specialist, Excel Automation Expert, and Custom PHP Developer with over **10 years of professional experience**.
 
 My professional journey combines institutional data management, administrative operations, spreadsheet automation, reporting, and custom web application development.
 
@@ -71,7 +71,7 @@ I enjoy solving practical problems through technology, improving productivity, a
 | 🌐 Additional Expertise | PHP Development & Automation |
 | 🎓 Qualification | BS Computer Science |
 | 🏛️ University | University of Education Lahore |
-| ⏳ Experience | 8+ Years |
+| ⏳ Experience | 10+ Years |
 | ⌨️ Typing Speed | 70+ WPM |
 | 📍 Location | Vehari, Punjab, Pakistan |
 | 🌎 Languages | English, Urdu & Punjabi |
@@ -97,7 +97,7 @@ I enjoy solving practical problems through technology, improving productivity, a
 <table>
 <tr>
 <td align="center" width="33%">
-<h2>8+</h2>
+<h2>10+</h2>
 <b>Years</b><br/>
 <sub>Professional Experience</sub>
 </td>
@@ -134,7 +134,7 @@ I enjoy solving practical problems through technology, improving productivity, a
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/PHP_8+-777BB4?style=flat-square&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP_10+-777BB4?style=flat-square&logo=php&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
