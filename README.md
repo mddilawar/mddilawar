@@ -1,314 +1,538 @@
+
+<!-- ============================================================
+     MUHAMMAD DILAWAR | PREMIUM GITHUB PROFILE README
+     Repository: github.com/mddilawar/mddilawar
+     Design: Multicolor Professional Developer Portfolio
+============================================================= -->
+
 <div align="center">
 
-# 🌟👋✨ Hi, I'm **Muhammad Dilawar** ✨👋🌟
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,20:1D4ED8,45:7C3AED,70:DB2777,100:06B6D4&text=MUHAMMAD%20DILAWAR&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20SPECIALIST%20%7C%20EXCEL%20EXPERT%20%7C%20PHP%20DEVELOPER&descAlignY=58&descSize=16&animation=fadeIn" alt="Muhammad Dilawar Premium Banner"/>
 
-### 💻 *Remote Data Entry Operator* 🔹 📊 *Excel Specialist & Workflow Automation* 🔹 🌐 *PHP & Custom Website Developer* 🔹 🗄️ *Data Management & Reporting* 🔹 📈 *Smart Analytics & Digital Solutions* 🚀
+<br/>
 
-<p>
-  <a href="https://mddilawar.github.io/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Live_Portfolio-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Portfolio" />
-  </a>
-  <a href="https://github.com/mddilawar" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/muhammad-dilawar-vhr/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:mdhdilawardeo@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://wa.me/447927458449?text=Hello" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
+# 👋 Hello, I'm Muhammad Dilawar!
+
+### 💻 Data Management Specialist | 📊 Excel & Automation Expert | 🌐 PHP Developer
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Turning+Complex+Data+Into+Organized+Intelligence;Building+Custom+PHP+%26+MySQL+Applications;Advanced+Excel+%26+Spreadsheet+Automation;Professional+Data+Processing+%26+Reporting;Creating+Practical+Digital+Solutions" alt="Animated Professional Introduction"/>
+
+<br/>
+
+<a href="https://mddilawar.github.io/">
+<img src="https://img.shields.io/badge/🌐_MY_LIVE_PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://linkedin.com/in/muhammad-dilawar-vhr">
+<img src="https://img.shields.io/badge/💼_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:mdhdilawardeo@gmail.com">
+<img src="https://img.shields.io/badge/📧_CONTACT_ME-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/EXPERIENCE-8%2B_YEARS-16A34A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/EDUCATION-BS_COMPUTER_SCIENCE-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TYPING_SPEED-70%2B_WPM-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/WORK-REMOTE_READY-EA580C?style=for-the-badge"/>
+
+<br/><br/>
+
+**📍 Vehari, Punjab, Pakistan**
+
+</div>
+
+---
+
+<div align="center">
+
+## 🌈 WELCOME TO MY DIGITAL WORLD
+
+**Data. Technology. Automation. Innovation.**
+
+</div>
+
+# 👨‍💻 About Me
+
+I am **Muhammad Dilawar**, a Computer Science graduate, Data Management Specialist, Excel Automation Expert, and Custom PHP Developer with over **8 years of professional experience**.
+
+My professional journey combines institutional data management, administrative operations, spreadsheet automation, reporting, and custom web application development.
+
+I specialize in transforming unorganized information into structured datasets, automating repetitive processes, building intelligent spreadsheet solutions, and developing dynamic database-driven websites.
+
+I enjoy solving practical problems through technology, improving productivity, and creating reliable digital systems.
+
+### 🎯 My Professional Identity
+
+| Category | Details |
+|:---|:---|
+| 👤 Name | Muhammad Dilawar |
+| 💼 Profession | Data Entry Operator & Excel Specialist |
+| 🌐 Additional Expertise | PHP Development & Automation |
+| 🎓 Qualification | BS Computer Science |
+| 🏛️ University | University of Education Lahore |
+| ⏳ Experience | 8+ Years |
+| ⌨️ Typing Speed | 70+ WPM |
+| 📍 Location | Vehari, Punjab, Pakistan |
+| 🌎 Languages | English, Urdu & Punjabi |
+| 💻 Work Preference | Remote / Freelance / Professional Collaboration |
+
+### 💡 What I Bring to the Table
+
+- 📊 Advanced Excel solutions and spreadsheet automation.
+- 🗄️ Professional data entry, processing, cleaning, and validation.
+- ⚙️ VBA macros and Google Apps Script automation.
+- 📈 Structured reporting and data analysis.
+- 🌐 Custom PHP and MySQL web applications.
+- 🎨 Responsive HTML5, CSS3, and JavaScript interfaces.
+- 🔄 Data migration and document conversion.
+- 🔍 OCR and image-to-text processing.
+
+---
+
+# 🏆 Professional Highlights
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+<h2>8+</h2>
+<b>Years</b><br/>
+<sub>Professional Experience</sub>
+</td>
+<td align="center" width="33%">
+<h2>70+</h2>
+<b>WPM</b><br/>
+<sub>Typing Speed</sub>
+</td>
+<td align="center" width="33%">
+<h2>500+</h2>
+<b>Records</b><br/>
+<sub>Survey Responses Processed</sub>
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+# 🛠️ My Technology Stack
+
+## 🌐 Programming & Web Development
+
+<p align="left">
+<a href="https://www.php.net/"><img src="https://skillicons.dev/icons?i=php" height="48" alt="PHP"/></a>
+<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" height="48" alt="HTML5"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" height="48" alt="CSS3"/></a>
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="48" alt="Git"/></a>
+<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"/></a>
+<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" height="48" alt="VS Code"/></a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Experience-10+_Years-2ea44f?style=for-the-badge" alt="Experience" />
-  <img src="https://img.shields.io/badge/Processing_Time_Saved-Up_to_30%25-0078D4?style=for-the-badge" alt="Efficiency" />
-  <img src="https://img.shields.io/badge/Location-Vehari_%26_Lahore,_Pakistan-E65100?style=for-the-badge" alt="Location" />
-  <img src="https://img.shields.io/badge/Work_Style-Remote_%7C_On--Site_%7C_Freelance-6A1B9A?style=for-the-badge" alt="Work Style" />
+<img src="https://img.shields.io/badge/PHP_8+-777BB4?style=flat-square&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
 </p>
 
-</div>
+## 📊 Microsoft Office & Data Management
+
+<p>
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white"/>
+</p>
+
+## ⚙️ Automation & Productivity
+
+<p>
+<img src="https://img.shields.io/badge/VBA-217346?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/Excel_Macros-107C41?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Workflow_Automation-7C3AED?style=for-the-badge"/>
+</p>
 
 ---
 
-## 👨‍💻 About Me
+# 📊 Technical Expertise & Skill Matrix
+
+## Excel & Spreadsheet Engineering
+
+| Skill | Level |
+|:---|:---:|
+| PivotTables & VLOOKUP | 96% |
+| VBA & Excel Macros | 93% |
+| Excel Backend Operations | 88% |
+| Advanced Spreadsheet Management | Advanced |
+| Automated Reporting | Advanced |
+| Data Validation | Advanced |
+
+## Data Management
+
+| Skill | Level |
+|:---|:---:|
+| Data Entry | 95% |
+| Data Cleaning | 94% |
+| Large Dataset Management | 92% |
+| OCR & Image Conversion | 88% |
+| Data Verification | Advanced |
+| Data Migration | Advanced |
+
+## Web Development
+
+| Skill | Level |
+|:---|:---:|
+| JavaScript & CSS | 85% |
+| Website Building | 82% |
+| Google Apps Script | 80% |
+| PHP Development | Practical Experience |
+| MySQL | Practical Experience |
+| Responsive Web Design | Practical Experience |
+
+<sub>Percentages represent self-assessed proficiency, not external certification scores.</sub>
+
+---
+
+# 🚀 Featured Projects & Digital Products
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Turning+messy+data+into+clean%2C+automated+reports+%F0%9F%93%8A;Building+custom+PHP+%26+MySQL+websites+from+scratch+%F0%9F%8C%90;10%2B+Years+of+making+workflows+faster+%26+easier+%E2%9A%A1" alt="Typing Animation" />
+
+### BUILDING PRACTICAL SOLUTIONS FOR REAL-WORLD NEEDS
+
 </div>
 
-Hey there! 👋 I'm **Muhammad Dilawar** - a Data Management Specialist, Excel Automation enthusiast, and Custom PHP Developer with **10+ years of hands-on experience**. I enjoy taking repetitive, time-consuming data tasks and turning them into smooth, automated systems, while building practical websites that simply work.
+## 🟦 01. ADVEIE – Academic Publishing Platform
 
-- 🎓 **The Foundation:** BS in Computer Science (**BS-CS**) from the *University of Education, Lahore*, backed by technical training (PBTE) and *DigiSkills* certifications in SEO & Virtual Assistance.
-- ⚡ **Real Impact:** Built custom Excel macros, Pivot Tables, and smart templates that cut data processing time by **up to 30%**.
-- 🗄️ **Data & Research:** Spent **8+ years** managing institutional records (*Govt. Graduate College* & *Deputy Director Colleges, Vehari*), migrating legacy systems, and analyzing **500+ survey responses**.
-- 🌐 **Web Craft:** I build responsive **PHP, MySQL, HTML5, CSS3 & JS** web apps - from custom CRUD portals to platforms like *Adveie*, *OpenLearning LMS*, and *Online Free Tools*.
-- 🤝 **Let's Connect:** Fluent in **English**, and native in **Urdu** & **Punjabi** - always open to remote, freelance, or team collaborations!
+<a href="https://adveie.com">
+<img src="https://img.shields.io/badge/VISIT_ADVEIE-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+**Advances in Educational Inclusion and Equity**
+
+An academic research and journal publishing project focused on educational inclusion, equity, scholarly research, and digital academic publishing.
+
+**Technology:** PHP • MySQL • HTML5 • CSS3 • JavaScript
+
+## 🟪 02. Online Free Tools
+
+<a href="https://onlinefreetools.adveie.com">
+<img src="https://img.shields.io/badge/EXPLORE_ONLINE_TOOLS-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+A digital productivity platform focused on practical online utilities.
+
+**Categories include:**
+
+- Research & Writing
+- PDF & Documents
+- Citations & References
+- Research Statistics
+- Publishing & Editorial
+- SEO & Discovery
+- Admin & Technical
+
+## 🟩 03. OpenLearning LMS
+
+<a href="https://openlearninglms.adveie.com">
+<img src="https://img.shields.io/badge/OPEN_LEARNING_LMS-059669?style=for-the-badge"/>
+</a>
+
+A learning management platform for digital education and structured learning workflows.
+
+## 🟧 04. Pakistan Mart
+
+<a href="https://pakistanmart.adveie.com">
+<img src="https://img.shields.io/badge/VISIT_PAKISTAN_MART-E11D48?style=for-the-badge"/>
+</a>
+
+An e-commerce and product showcase web project.
+
+## 🟨 05. Natural Juice Vehari
+
+<a href="https://naturaljuicevehari.site.je/">
+<img src="https://img.shields.io/badge/VIEW_BUSINESS_WEBSITE-CA8A04?style=for-the-badge"/>
+</a>
+
+A business-oriented digital presence for a regional natural juice brand.
+
+## 🟥 06. Sarmad Cabs Drive
+
+<a href="https://sarmadcabsdrive.site.je/">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-EA580C?style=for-the-badge"/>
+</a>
+
+A web presence for transportation and cab services.
+
+## 🟦 07. Personal Portfolio
+
+<a href="https://mddilawar.github.io/">
+<img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-2563EB?style=for-the-badge"/>
+</a>
+
+My central professional portfolio showcasing data management, technical skills, projects, and digital work.
+
+---
+
+# 💼 Professional Experience
+
+## 🏢 Freelance PHP Developer & Data Specialist
+
+**February 2020 – Present**
+
+- Developing custom PHP and MySQL applications.
+- Building dynamic forms, CRUD modules, and database-driven websites.
+- Creating Excel automation templates and VBA macros.
+- Developing PivotTable reports and spreadsheet dashboards.
+- Performing data migration, cleansing, and conversion.
+- Processing CSV, Excel, PDF, and OCR-based datasets.
+- Collecting, verifying, and analyzing 500+ survey responses.
+- Delivering remote data management and development work.
+
+## 🏛️ Govt. Graduate College (Women), Vehari
+
+**Data Entry Operator / Computer Operator**
+
+**February 2016 – November 2023 | 7+ Years**
+
+- Managed student records, admission databases, and institutional files.
+- Performed accurate data entry and record maintenance.
+- Prepared official correspondence and administrative reports.
+- Created structured Excel spreadsheets and statistical summaries.
+- Prepared presentations using Microsoft PowerPoint.
+- Coordinated with departments to resolve data discrepancies.
+- Maintained organized digital archives.
+
+## 🏢 Deputy Director Colleges, District Vehari
+
+**Data Entry Operator & Office Training**
+
+**1 Year**
+
+- Supported departmental data and administrative records.
+- Managed documentation and reporting workflows.
+- Worked with Microsoft Office and computer applications.
+- Received practical training in office automation, emailing, and PHP web development.
+
+---
+
+# 🎓 Education & Certifications
+
+## 🎓 Academic Qualification
+
+**Bachelor of Science in Computer Science (BS-CS)**
+
+University of Education Lahore
+
+`2019 – 2023`
+
+## 🏅 Professional Training – PBTE / PVTI
+
+**Computer Application & Office Professional**
+
+District Vehari
+
+`Issued: 29 January 2016`
+
+Training areas:
+
+- Microsoft Word
+- Advanced Microsoft Excel
+- Formulas and PivotTables
+- Macros and Charts
+- Data Validation
+- Data Entry & Cleaning
+- Microsoft PowerPoint
+- PHP Website Development
+- HTML, CSS, JavaScript and SQL
+
+## 🌐 DigiSkills Training Program – DSTP 2.0
+
+**Virtual University of Pakistan**
+
+`Issued: 20 October 2022`
+
+| Course | Certificate ID |
+|:---|:---|
+| Search Engine Optimization (SEO) | GHWW2XAMK |
+| Virtual Assistant | WKJGATFMK |
+
+Certificate verification: [DigiSkills Certificate Verification](https://digiskills.pk/verify)
+
+---
+
+# 🔄 My Professional Workflow
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Status-Open_for_Work-2ea44f?style=for-the-badge&logo=github" alt="Open for Work" />
-  <img src="https://img.shields.io/badge/Experience-10%2B_Years-0078D4?style=for-the-badge" alt="10+ Years Experience" />
-  <img src="https://img.shields.io/badge/Workflows-30%25_Faster-E65100?style=for-the-badge" alt="30% Faster" />
-</div>
 
----
-
-## 💼 Work Experience & Key Highlights
-
-### 🔹 Freelance PHP Custom Website Developer & Data Specialist
-`01/02/2020 – Present`
-- **Custom PHP & MySQL Applications:** Built dynamic web modules, interactive forms, CRUD record portals, and database-driven websites using **HTML5, CSS3, JavaScript, PHP, and SQL**.
-- **Excel Automation & Reporting:** Engineered automated data entry templates, **Pivot Tables, Macros, VLOOKUP/XLOOKUP, and dynamic dashboards**, cutting data processing time by **up to 30%**.
-- **Data Migration & Cleansing:** Led data migration from outdated systems to organized platforms for institutional records and cleaned/converted multi-format datasets (CSV, Excel, PDF, OCR).
-- **Survey Data Operations:** Collected, verified, and analyzed **500+ survey records** for structured academic and research reporting.
-- **Remote Execution:** Delivered remote data entry, web development, and reporting tasks for clients with high accuracy and minimal supervision.
-
-### 🔹 Data Entry Operator / Computer Operator - *Govt. Graduate College (Women), Vehari*
-`06/02/2016 – 03/11/2023` *(7+ Years)*
-- Managed daily data entry, student records, admission databases, and institutional files with strict accuracy and data integrity.
-- Drafted and formatted official correspondence, letters, and administrative reports in **MS Word**.
-- Built structured spreadsheets, formulas, statistical summaries, and visual reports in **MS Excel**, plus presentations in **MS PowerPoint**.
-- Coordinated across college departments to meet deadlines, resolve data discrepancies, and maintain clean digital archives.
-
-### 🔹 Data Entry Operator & Office Training - *Deputy Director Colleges, District Vehari*
-`1 Year`
-- Supported district-level academic and administrative record management, documentation, and reporting workflows.
-- Completed practical training in **Computer Applications, Office Automation, Emailing, MS Office, and PHP Web Development** *(ICT - EQF Level 4)*.
-
----
-
-## 🚀 Featured Projects, Websites & Links
-
-Explore live demos, web applications, and repositories across **[mddilawar.github.io](https://mddilawar.github.io/)** and **[github.com/mddilawar](https://github.com/mddilawar)**:
-
-<table width="100%">
-  <thead>
-    <tr bgcolor="#1F4E78">
-      <th><font color="#FFFFFF">🌐 Project / Website</font></th>
-      <th><font color="#FFFFFF">🏷️ Category</font></th>
-      <th><font color="#FFFFFF">✨ Key Highlights</font></th>
-      <th><font color="#FFFFFF">🔗 Link</font></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr bgcolor="#F4F8FB">
-      <td><strong>Adveie</strong></td>
-      <td><img src="https://img.shields.io/badge/Custom_PHP-777BB4?style=flat-square" alt="Custom PHP" /></td>
-      <td>Custom PHP web platform, dynamic pages, and structured modules</td>
-      <td><a href="https://adveie.com/">🌐 Advances in Educational Inclusion and Equity</a></td>
-    </tr>
-    <tr bgcolor="#FFFFFF">
-      <td><strong>Online Free Tools</strong></td>
-      <td><img src="https://img.shields.io/badge/Web_Utilities-00897B?style=flat-square" alt="Web Utilities" /></td>
-      <td>Collection of practical online utilities and productivity tools</td>
-      <td><a href="https://onlinefreetools.adveie.com/">🛠️ View Tools</a></td>
-    </tr>
-    <tr bgcolor="#F4F8FB">
-      <td><strong>OpenLearning LMS</strong></td>
-      <td><img src="https://img.shields.io/badge/EdTech_LMS-3949AB?style=flat-square" alt="EdTech LMS" /></td>
-      <td>Learning management platform for structured courses and study workflows</td>
-      <td><a href="https://openlearninglms.adveie.com/">📚 Explore LMS</a></td>
-    </tr>
-    <tr bgcolor="#FFFFFF">
-      <td><strong>Pakistan Mart</strong></td>
-      <td><img src="https://img.shields.io/badge/E--Commerce-D81B60?style=flat-square" alt="E-Commerce" /></td>
-      <td>Online shopping and product showcase web platform</td>
-      <td><a href="https://pakistanmart.adveie.com/">🛒 Visit Store</a></td>
-    </tr>
-    <tr bgcolor="#F4F8FB">
-      <td><strong>Natural Juice Vehari</strong></td>
-      <td><img src="https://img.shields.io/badge/Local_Brand-43A047?style=flat-square" alt="Local Brand" /></td>
-      <td>Dedicated business website for a regional natural juice brand</td>
-      <td><a href="https://naturaljuicevehari.site.je/">🥤 View Site</a></td>
-    </tr>
-    <tr bgcolor="#FFFFFF">
-      <td><strong>Sarmad Cabs Drive</strong></td>
-      <td><img src="https://img.shields.io/badge/Transport_Service-FB8C00?style=flat-square" alt="Transport Service" /></td>
-      <td>Service-oriented web presence for cab and driving services</td>
-      <td><a href="https://sarmadcabsdrive.site.je/">🚗 View Project</a></td>
-    </tr>
-    <tr bgcolor="#F4F8FB">
-      <td><strong>Custom Client Sites & Software</strong></td>
-      <td><img src="https://img.shields.io/badge/Web_%26_Software-181717?style=flat-square" alt="Web & Software" /></td>
-      <td>Private client websites, video editor, and GitHub software utilities</td>
-      <td><a href="https://github.com/mddilawar">💻 GitHub Repos</a></td>
-    </tr>
-  </tbody>
+<table>
+<tr>
+<td align="center">
+<h3>📥</h3>
+<b>01. INPUT</b>
+<br/><sub>Raw Data / Requirements</sub>
+</td>
+<td align="center">➜</td>
+<td align="center">
+<h3>🧹</h3>
+<b>02. PROCESS</b>
+<br/><sub>Cleaning & Organization</sub>
+</td>
+<td align="center">➜</td>
+<td align="center">
+<h3>⚙️</h3>
+<b>03. AUTOMATE</b>
+<br/><sub>Scripts & Development</sub>
+</td>
+<td align="center">➜</td>
+<td align="center">
+<h3>✅</h3>
+<b>04. DELIVER</b>
+<br/><sub>Verified Results</sub>
+</td>
+</tr>
 </table>
 
----
-
-## 🛠️ Technical Skills, Tools & Capabilities
-
-### 🌐 Web Development, Databases & Hosting
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL_/_SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![cPanel](https://img.shields.io/badge/cPanel_&_Web_Hosting-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white)
-![GitHub](https://img.shields.io/badge/Git_&_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-- **Core Web Capabilities:** Custom Website Development, PHP Web Applications, CRUD Systems, Custom Forms, Responsive Layouts, cPanel Management, and AI-Assisted Web Workflows.
-
-### 📊 Data Management, Excel & Office Suite
-![MS Excel](https://img.shields.io/badge/MS_Excel_(Pivot_|_Macros_|_Dashboards)-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![MS Word](https://img.shields.io/badge/MS_Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white)
-![MS PowerPoint](https://img.shields.io/badge/MS_PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=google-sheets&logoColor=white)
-![WPS & XPS Office](https://img.shields.io/badge/WPS_&_XPS_Office-1E88E5?style=for-the-badge)
-![InPage Urdu](https://img.shields.io/badge/InPage_Urdu-4CAF50?style=for-the-badge)
-
-- **Core Data Capabilities:** Fast & Accurate Data Entry, Remote Data Entry, Data Cleaning & Cleansing, Data Migration, Data Collection & Reporting, Excel Automation, Custom PowerPoint Presentations, OCR & PDF Conversion, and Time Management.
+</div>
 
 ---
 
-## 📜 Education, Certifications & Training
+# 🌍 Professional Services
 
-- 🎓 **BS in Computer Science (BS-CS)** - *University of Education, Lahore* `(2019–2023)`
-- 🏅 **Computer Application & Office Professional (PBTE / PVTI District Vehari)** - *Issued 29/01/2016*
-  - Covered MS Word, advanced MS Excel (formulas, pivot tables, macros, charts, data validation), MS PowerPoint, data entry/cleaning/conversion, and PHP custom website development using HTML, CSS, JavaScript, and SQL.
-- 🌐 **DigiSkills Training Program (DSTP2.0-BATCH-02)** - *Issued 20/10/2022*
-  - **Search Engine Optimization (SEO)** - Certificate ID: `GHWW2XAMK`
-  - **Virtual Assistant** - Certificate ID: `WKJGATFMK`
-  - Verifiable at [digiskills.pk/verify](https://digiskills.pk/verify)
-- 📌 **Additional Credentials & Focus Areas:** Microsoft Excel Certification, Remote Data Entry Certification, Data Management & Analytics Course, Data Entry Best Practices, and AI Tools / Workflow Automation.
+| Service | Capabilities |
+|:---|:---|
+| 📊 Data Entry | Accurate and structured data entry |
+| 📈 Excel Solutions | Formulas, PivotTables and reporting |
+| 🧹 Data Cleaning | Formatting, validation and deduplication |
+| ⚙️ Automation | VBA, macros and Apps Script |
+| 🗄️ Data Management | Record organization and processing |
+| 📄 Document Processing | OCR, PDF and spreadsheet conversion |
+| 🌐 PHP Development | Custom websites and applications |
+| 🐬 Database Development | MySQL and database integration |
+| 📋 Reporting | Structured reports and summaries |
+| 🎨 Frontend Development | HTML5, CSS3 and JavaScript |
 
 ---
 
-## 📈 Live Activity, Core Strengths & Workflow
+# 🌐 Languages
+
+<p>
+<img src="https://img.shields.io/badge/English-Fluent-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Urdu-Native-059669?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Punjabi-Native-D97706?style=for-the-badge"/>
+</p>
+
+---
+
+# 📈 GitHub Analytics
 
 <div align="center">
 
-  <!-- Animated Typing Header -->
-  <a href="https://github.com/mddilawar">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Turning+raw+data+into+clean%2C+automated+insights+%F0%9F%93%8A;Building+fast%2C+reliable+PHP+%26+MySQL+web+apps+%F0%9F%8C%90;10%2B+Years+of+making+daily+workflows+effortless+%E2%9A%A1" alt="Live Skill Showcase" />
-  </a>
+<a href="https://github.com/mddilawar">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=mddilawar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics"/>
+</a>
 
-  <br/><br/>
+<a href="https://github.com/mddilawar">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mddilawar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages"/>
+</a>
 
-  <!-- Live Status Badges -->
-  <p>
-    <a href="https://github.com/mddilawar">
-      <img src="https://img.shields.io/github/followers/mddilawar?label=Followers&style=for-the-badge&color=0EA5E9&labelColor=0F172A" alt="GitHub Followers" />
-    </a>
-    <a href="https://github.com/mddilawar?tab=repositories">
-      <img src="https://img.shields.io/badge/Repositories-Active_%26_Updated-10B981?style=for-the-badge&labelColor=0F172A&logo=github" alt="Repositories" />
-    </a>
-    <a href="https://mddilawar.github.io/">
-      <img src="https://img.shields.io/badge/Live_Portfolio-Online-F59E0B?style=for-the-badge&labelColor=0F172A&logo=google-chrome&logoColor=white" alt="Portfolio Online" />
-    </a>
-  </p>
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=mddilawar&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mddilawar&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity"/>
 
 </div>
-
-### 🎯 Where I Add the Most Value
-
-<table width="100%">
-  <thead>
-    <tr bgcolor="#0F172A">
-      <th align="left" width="28%"><font color="#38BDF8">💡 Focus Area</font></th>
-      <th align="left" width="52%"><font color="#38BDF8">🛠️ What I Actually Do</font></th>
-      <th align="center" width="20%"><font color="#38BDF8">⚡ Real Impact</font></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr bgcolor="#F8FAFC">
-      <td><strong>📊 Excel & Automation</strong></td>
-      <td><code>█████████░ 98%</code> - Macros, Pivot Tables & live dashboards</td>
-      <td align="center"><img src="https://img.shields.io/badge/30%25_Faster-16A34A?style=flat-square" alt="30% Faster" /></td>
-    </tr>
-    <tr bgcolor="#FFFFFF">
-      <td><strong>🗄️ Data & Records</strong></td>
-      <td><code>██████████ 99%</code> - High-accuracy entry, cleaning & migration</td>
-      <td align="center"><img src="https://img.shields.io/badge/500K%2B_Surveys-0284C7?style=flat-square" alt="500K+ Surveys" /></td>
-    </tr>
-    <tr bgcolor="#F8FAFC">
-      <td><strong>🌐 PHP & MySQL Web</strong></td>
-      <td><code>█████████░ 88%</code> - Custom CRUD portals, forms & web apps</td>
-      <td align="center"><img src="https://img.shields.io/badge/Full_Stack-7C3AED?style=flat-square" alt="Full Stack" /></td>
-    </tr>
-    <tr bgcolor="#FFFFFF">
-      <td><strong>📝 Office & Reporting</strong></td>
-      <td><code>█████████░ 95%</code> - Clean docs, sheets & executive decks</td>
-      <td align="center"><img src="https://img.shields.io/badge/10%2B_Years-EA580C?style=flat-square" alt="10+ Years" /></td>
-    </tr>
-  </tbody>
-</table>
-
-### 🔄 How Every Project Flows
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2400&pause=800&color=34D399&center=true&vCenter=true&width=720&lines=%F0%9F%93%A5+Raw+Data+%2F+Idea+%E2%9E%94+%F0%9F%A7%B9+Clean+%26+Structure+%E2%9E%94+%E2%9A%99%EF%B8%8F+Automate+%2F+Build+%E2%9E%94+%E2%9C%85+On-Time+Delivery" alt="Live Workflow Pipeline" />
-</div>
-
-## 🌱 Interests & Continuous Learning
-
-- 🤖 **AI & Workflow Automation:** Experimenting with AI tools, web automation, and smart scripts to speed up repetitive data and coding tasks.
-- 🛠️ **Web & Utility Building:** Developing clean custom PHP/HTML/JS tools, digital layouts, and practical software utilities.
-- 📚 **Lifelong Learning:** Continuously learning modern web technologies, data analytics, software tools, and cybersecurity fundamentals.
 
 ---
 
-## 📬 Contact & Links
+# 🎯 Career Goals & Interests
 
-<table width="100%">
-  <thead>
-    <tr bgcolor="#1F4E78">
-      <th><font color="#FFFFFF">📌 Channel</font></th>
-      <th><font color="#FFFFFF">🏷️ Type</font></th>
-      <th><font color="#FFFFFF">🔗 Details / Link</font></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr bgcolor="#F4F8FB">
-      <td><strong>📧 Email</strong></td>
-      <td><img src="https://img.shields.io/badge/Direct_Mail-D14836?style=flat-square" alt="Direct Mail" /></td>
-      <td><a href="mailto:mdhdilawardeo@gmail.com">mdhdilawardeo@gmail.com</a></td>
-    </tr>
-    <tr bgcolor="#FFFFFF">
-      <td><strong>📱 Phone Numbers</strong></td>
-      <td><img src="https://img.shields.io/badge/Voice_%26_SMS-00897B?style=flat-square" alt="Voice & SMS" /></td>
-      <td><code>+92 304 0010809</code> | <code>+44 7927 458449</code></td>
-    </tr>
-    <tr bgcolor="#F4F8FB">
-      <td><strong>💬 WhatsApp</strong></td>
-      <td><img src="https://img.shields.io/badge/Instant_Chat-25D366?style=flat-square" alt="Instant Chat" /></td>
-      <td><a href="https://wa.me/447927458449?text=Hello">Chat on WhatsApp</a></td>
-    </tr>
-    <tr bgcolor="#FFFFFF">
-      <td><strong>🌐 Portfolio</strong></td>
-      <td><img src="https://img.shields.io/badge/Live_Showcase-0A66C2?style=flat-square" alt="Live Showcase" /></td>
-      <td><a href="https://mddilawar.github.io/">https://mddilawar.github.io/</a></td>
-    </tr>
-    <tr bgcolor="#F4F8FB">
-      <td><strong>💻 GitHub</strong></td>
-      <td><img src="https://img.shields.io/badge/Code_%26_Repos-181717?style=flat-square" alt="Code & Repos" /></td>
-      <td><a href="https://github.com/mddilawar">https://github.com/mddilawar</a></td>
-    </tr>
-    <tr bgcolor="#FFFFFF">
-      <td><strong>💼 LinkedIn</strong></td>
-      <td><img src="https://img.shields.io/badge/Professional-0077B5?style=flat-square" alt="Professional" /></td>
-      <td><a href="https://www.linkedin.com/in/muhammad-dilawar-vhr/">https://www.linkedin.com/in/muhammad-dilawar-vhr/</a></td>
-    </tr>
-    <tr bgcolor="#F4F8FB">
-      <td><strong>📷 Instagram</strong></td>
-      <td><img src="https://img.shields.io/badge/Social-E4405F?style=flat-square" alt="Social" /></td>
-      <td><a href="https://www.instagram.com/mdhilawar/">https://www.instagram.com/mdhilawar/</a></td>
-    </tr>
-    <tr bgcolor="#FFFFFF">
-      <td><strong>📘 Facebook</strong></td>
-      <td><img src="https://img.shields.io/badge/Community-1877F2?style=flat-square" alt="Community" /></td>
-      <td><a href="https://www.facebook.com/mdh.dilawar">https://www.facebook.com/mdh.dilawar</a></td>
-    </tr>
-  </tbody>
-</table>
+My professional interests include:
+
+- Advanced Data Analytics.
+- Excel and Spreadsheet Engineering.
+- Custom PHP Application Development.
+- Database Management Systems.
+- Workflow and Business Process Automation.
+- Educational Technology.
+- Digital Productivity Solutions.
+- AI-Assisted Development.
+- Remote Data Operations.
+
+I continuously work on improving my technical knowledge and developing practical solutions that make digital workflows more efficient.
+
+---
+
+# 🤝 Let's Connect & Collaborate
+
+<div align="center">
+
+### HAVE A PROJECT OR PROFESSIONAL OPPORTUNITY?
+
+I am open to remote work, freelance projects, technical collaborations, and professional opportunities in data management, Excel automation, reporting, and PHP development.
+
+<br/>
+
+<a href="mailto:mdhdilawardeo@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL_ME-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://wa.me/447927458449?text=Hello">
+<img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+</a>
+<a href="https://linkedin.com/in/muhammad-dilawar-vhr">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+| Platform | Professional Link |
+|:---|:---|
+| 🌐 Live Portfolio | [mddilawar.github.io](https://mddilawar.github.io/) |
+| 🐙 GitHub | [github.com/mddilawar](https://github.com/mddilawar) |
+| 💼 LinkedIn | [Muhammad Dilawar](https://linkedin.com/in/muhammad-dilawar-vhr) |
+| 📧 Email | [mdhdilawardeo@gmail.com](mailto:mdhdilawardeo@gmail.com) |
+| 🌐 ADVEIE | [adveie.com](https://adveie.com) |
+| 🧰 Online Tools | [onlinefreetools.adveie.com](https://onlinefreetools.adveie.com) |
+
+</div>
 
 ---
 
 <div align="center">
-  <h3>⭐ Open to Remote Data Entry, Excel Analytics, Administrative & Custom PHP Web Projects</h3>
-  <p><i>Thank you for visiting my profile - let's build clean data systems and practical web solutions together.</i></p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:06B6D4,30:2563EB,65:7C3AED,100:DB2777&section=footer&text=THANK%20YOU%20FOR%20VISITING&fontSize=27&fontColor=FFFFFF&fontAlignY=55" alt="Thank You Footer"/>
+
+### 💙 Turning Data Into Intelligence
+
+### 🚀 Building Digital Solutions That Matter
+
+**Muhammad Dilawar**
+
+<sub>Data Management • Excel Automation • Reporting • PHP Development</sub>
+
+<br/>
+
+<img src="https://img.shields.io/badge/BUILT_WITH-PASSION-EC4899?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/POWERED_BY-CURIOSITY-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DRIVEN_BY-INNOVATION-059669?style=for-the-badge"/>
+
+<br/><br/>
+
+<a href="https://github.com/mddilawar">
+<img src="https://img.shields.io/badge/⭐_EXPLORE_MY_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<sub>© 2026 Muhammad Dilawar. All Rights Reserved.</sub>
+
 </div>
+
+<!-- END OF MUHAMMAD DILAWAR GITHUB PROFILE -->
